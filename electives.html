@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#04101a">
+<meta name="description" content="سه کارگاه موازی چهارجلسه‌ای شب‌ساخت ۲ از نقشه‌های راه SACE: هوش مصنوعی کاربردی (W1)، لینوکس (W2)، امنیت و CTF (W3).">
+<meta property="og:title" content="کارگاه‌های موازی W1/W2/W3 — شب‌ساخت ۲ | SACE">
+<meta property="og:description" content="سه کارگاه موازی چهارجلسه‌ای شب‌ساخت ۲ از نقشه‌های راه SACE: هوش مصنوعی کاربردی (W1)، لینوکس (W2)، امنیت و CTF (W3).">
+<meta property="og:url" content="https://shaiinarab.github.io/sace-event-bootcamp-nights/electives.html">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://shaiinarab.github.io/sace-event-bootcamp-nights/electives.html">
+<title>کارگاه‌های موازی W1/W2/W3 — شب‌ساخت ۲ | SACE</title>
+<style>
+:root{color-scheme:dark;--bg:#04101a;--panel:#0a1d2b;--panel2:#0e2738;--line:#1d3f52;--text:#eaf6ff;--muted:#93b1c4;--accent:#7fd1ff;--radius:20px;--ink:#04101a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:radial-gradient(ellipse at 84% 0%,#0e2738 0,transparent 36rem),radial-gradient(ellipse at 6% 42%,#0a1d2b 0,transparent 32rem),var(--bg);color:var(--text);font-family:Vazirmatn,"Noto Sans Arabic",Tahoma,system-ui,sans-serif;line-height:1.9;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
+.skip{position:absolute;top:-3rem;right:1rem;background:var(--accent);color:var(--ink);padding:8px 14px;border-radius:8px;z-index:30}.skip:focus{top:12px}
+.top{border-bottom:1px solid var(--line);font-size:11px;color:var(--muted);padding:8px 16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.top b{color:var(--accent);letter-spacing:.1em;direction:ltr}
+.header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,#04101a 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;direction:ltr;letter-spacing:.06em}
+.mark{width:38px;height:38px;border:1px solid var(--accent);border-radius:11px;display:grid;place-items:center;font-size:19px;background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.brand small{display:block;color:var(--muted);font-size:10px;font-weight:500;letter-spacing:0;text-align:right;direction:rtl}
+.navlinks{display:flex;gap:18px;color:var(--muted);font-size:12px;flex-wrap:wrap}
+.navlinks a:hover{color:var(--accent)}
+.nav-cta{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--accent);font-size:12px;white-space:nowrap}
+.hero{padding:64px 0 8px}
+.eyebrow{font:11px system-ui;letter-spacing:.18em;color:var(--accent);direction:ltr;text-align:right;margin:0}
+h1{font-size:clamp(30px,5.2vw,52px);line-height:1.35;margin:10px 0 14px}
+.hero-copy{color:var(--muted);max-width:780px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.pill{border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:4px 13px;font-size:12px;background:color-mix(in srgb,var(--accent) 7%,transparent)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:4px 0 30px}
+.cta{display:inline-block;background:var(--accent);color:var(--ink);font-weight:800;border-radius:12px;padding:11px 24px}
+.cta.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.section{padding:42px 0}
+.section.alt{background:color-mix(in srgb,var(--panel) 42%,transparent);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(22px,3.4vw,32px);margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 24px;max-width:780px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px;transition:border-color .18s ease,transform .18s ease}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card .num{font:700 12px system-ui;color:var(--accent);letter-spacing:.2em;direction:ltr;text-align:right}
+.card h3{margin:6px 0 8px;font-size:18px;line-height:1.5}
+.card p{color:var(--muted);font-size:13.5px;margin:0 0 8px}
+.card ul{color:var(--muted);font-size:13px;padding-right:18px;margin:0}
+.card li{margin:4px 0}
+.lvl{display:inline-block;margin-top:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:11px;color:var(--accent)}
+code{direction:ltr;display:inline-block;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:0 7px;font-size:12px;color:var(--accent)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:520px}
+th,td{border-bottom:1px solid var(--line);padding:11px 14px;text-align:right;vertical-align:top}
+th{background:var(--panel2);color:var(--accent);font-weight:700}
+td{color:var(--muted)}tr:last-child td{border-bottom:0}
+.sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;padding:0;list-style:none;margin:0}
+.sources a{display:block;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13px}
+.sources a:hover{border-color:var(--accent);color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted);font-size:12.5px}
+footer a{color:var(--accent)}
+@media(max-width:760px){
+  .navlinks{display:none}
+  .hero{padding:44px 0 4px}
+  .section{padding:32px 0}
+  .card{padding:16px}
+}
+@media(prefers-reduced-motion:reduce){.card:hover{transform:none}}
+
+.sace-bar{flex-wrap:wrap}
+.night{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin:0 0 16px;scroll-margin-top:120px}
+.night .num{font:700 12px system-ui;color:var(--accent);letter-spacing:.2em;direction:ltr;text-align:right}
+.night h3{margin:4px 0 6px;font-size:20px;line-height:1.5}
+.night h4{margin:14px 0 4px;font-size:14px;color:var(--accent)}
+.night p{color:var(--muted);font-size:13.5px;margin:4px 0}
+.night ol,.night ul{color:var(--muted);font-size:13.5px;padding-right:20px;margin:0}
+.night li{margin:4px 0}
+.night .meta{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 6px}
+.done{border:1px dashed var(--line);border-radius:12px;padding:10px 14px;font-size:13px;color:var(--text);background:var(--panel2)}
+.note{border-right:3px solid var(--accent);padding:10px 14px;background:var(--panel2);border-radius:10px;color:var(--muted);font-size:13.5px;margin:18px 0}
+
+</style>
+<link rel="stylesheet" href="./assets/fonts.css"><link rel="stylesheet" href="./assets/sace-pathway.css">
+</head>
+<body>
+<a class="skip" href="#main">پرش به محتوای اصلی</a>
+<div class="top"><span>SACE · شب‌ساخت ۲ — بوت‌کمپ شبانهٔ مهندسی نرم‌افزار</span><b>sace-event-bootcamp-nights</b></div>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="./"><span class="mark">۲</span><span>شب‌ساخت ۲<small>ده شب ساخت، یک ابزار واقعی</small></span></a>
+<nav class="navlinks" aria-label="ناوبری اصلی"><a href="./#structure">ساختار</a><a href="./#schedule">تقویم</a><a href="./#electives">کارگاه‌ها</a><a href="./#showcase">شب‌نمایش</a><a href="nights.html">۱۰ شب</a><a href="electives.html">جزئیات کارگاه‌ها</a><a href="register.html">ثبت‌نام</a></nav>
+<a class="nav-cta" href="https://shaiinarab.github.io/sace-hub/">SACE Hub ↗</a>
+</div></header>
+<nav class="sace-bar" aria-label="ناوبری شب‌ساخت"><a href="index.html#start-here"><span class="n">۰۱</span>شروع</a><a href="index.html#structure"><span class="n">۰۲</span>ساختار</a><a href="index.html#schedule"><span class="n">۰۳</span>تقویم</a><a href="index.html#electives"><span class="n">۰۴</span>کارگاه‌ها</a><a href="index.html#showcase"><span class="n">۰۵</span>شب‌نمایش</a><a href="nights.html"><span class="n">۰۶</span>۱۰ شب</a><a href="register.html"><span class="n">۰۷</span>ثبت‌نام</a><a href="index.html#sace-diag"><span class="n">۰۸</span>آزمون آمادگی</a><a href="index.html#next-steps"><span class="n">۰۹</span>ادامه</a></nav>
+<main id="main">
+
+<section class="hero" id="top"><div class="wrap">
+<p class="eyebrow">PARALLEL WORKSHOPS · W1 / W2 / W3</p>
+<h1>سه نقشهٔ راه، چهار جلسه، یک غرفه</h1>
+<p class="hero-copy">کارگاه‌های موازی در بلوک B (۲۰:۳۵–۲۱:۳۰) شب‌های ۳، ۵، ۷ و ۹ برگزار می‌شوند. هر کارگاه یک تسهیل‌گر دارد که خودش آن نقشهٔ راه را رفته، ظرفیتش ۱۲ تا ۱۵ نفر است، و خروجی‌اش در غرفهٔ کارگاه‌ها در شب‌نمایش دیده می‌شود. هسته را جایگزین نمی‌کنند: اگر جلسهٔ کارگاه با تکلیف هسته تداخل کرد، تکلیف هسته اول است.</p>
+<div class="pills"><span class="pill">W1 هوش مصنوعی کاربردی</span><span class="pill">W2 لینوکس: مالکیت ماشین</span><span class="pill">W3 امنیت و CTF</span><span class="pill">۵۵ دقیقه + تمرین ۳۰–۶۰ دقیقه‌ای</span></div>
+<div class="actions"><a class="cta" href="register.html">ثبت‌نام و انتخاب کارگاه</a><a class="cta ghost" href="nights.html">برنامهٔ ده شب هسته</a></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+<article class="night" id="w1"><div class="num">W1 · ELECTIVE</div><h3>W1 — هوش مصنوعی کاربردی</h3><p>دموی قشنگ با ده خط کد ساخته می‌شود؛ سرویس قابل دفاع نه. تفاوت در سه چیز است: ارزیابی صادقانه، آگاهی از نشت داده، حساب هزینه/حریم. پس W1 اول مجموعهٔ آزمون، بعد عدد، بعد ادعا.</p><div class="meta"><span class="sace-tag">پیش‌نیاز: Python مقدماتی</span><span class="sace-tag">چهار جلسهٔ ۵۵ دقیقه‌ای · شب‌های ۳، ۵، ۷، ۹</span></div><div class="tablewrap" style="margin:12px 0"><table><thead><tr><th>جلسه</th><th>شب</th><th>نام</th><th>هدف و تمرین</th><th>خروجی جلسه</th></tr></thead><tbody><tr><td>۱</td><td>شب ۳</td><td><b>داده و خط پایه</b></td><td>یک وظیفهٔ کوچک و یک منبع انتخاب کن (دادهٔ آزاد/پیکرهٔ خودت)؛ با pandas بارگذاری و پاک‌سازی؛ ۱۵ نمونهٔ طلایی در evals/golden.jsonl (شامل ۲–۳ نمونهٔ abstain)؛ یک پاسخ‌دهندهٔ خط پایه بنویس و نرخ قبولی را اندازه بگیر.</td><td>task.md + golden.jsonl (≥۱۵) + عدد خط پایه</td></tr><tr><td>۲</td><td>شب ۵</td><td><b>اولین مدل و ارزیابی</b></td><td>scikit-learn: تقسیم train/test، یک مدل ساده (TF-IDF + LogisticRegression)؛ معیار درست (دقت/یادآوری/F1)؛ بررسی نشت داده؛ تحلیل ۵ شکست.</td><td>مدل + جدول معیار + تحلیل خطا</td></tr><tr><td>۳</td><td>شب ۷</td><td><b>زبان طبیعی و RAG</b></td><td>فراخوانی یک مدل زبانی (Ollama محلی با مدل کوچک یا درگاه رایگان؛ کلید فقط در .env)؛ خروجی JSON معتبر با schema؛ تکه‌سازی ۳ سند، بازیابی و پاسخ با ذکر منبع؛ قاعدهٔ «نمی‌دانم» وقتی منبع نیست.</td><td>پاسخ مستند + امتناع درست + عدد جدید</td></tr><tr><td>۴</td><td>شب ۹</td><td><b>مرزها و استقرار</b></td><td>تست تزریق پرامپت، قاعدهٔ PII، جدول توکن/هزینه، نرخ درخواست؛ رابط ساده (Streamlit/CLI)؛ گزارش یک‌صفحه‌ای ارزیابی و دستور اجرا در README.</td><td>reports/eval-v1.md + دموی قابل اجرا</td></tr></tbody></table></div><h4>«انجام‌شده» جلسه‌ها</h4><ul><li>evals/golden.jsonl ≥۱۵ خط، حداقل ۲ نمونهٔ abstain، هر خط question و expected دارد.</li><li>عدد مدل در reports/eval-v1.md ثبت شد و با خط پایه مقایسه شد؛ تقسیم train/test ثبت شد.</li><li>پاسخ‌ها منبع دارند؛ روی سؤال بی‌منبع «نمی‌دانم» می‌گوید؛ خروجی JSON با schema چک می‌شود.</li><li>چک‌لیست مرزها کامل است؛ کلید در .env است و در Git نیست.</li></ul><h4>خروجی نهایی و غرفهٔ شب‌نمایش</h4><p>مخزن ai-lab + گزارش ارزیابی یک‌صفحه‌ای (روش، عدد، ۵ شکست، محدودیت‌ها) + ویدیوی ۹۰ ثانیه‌ای.</p><h4>ابزار</h4><p>Python + pandas + scikit-learn؛ Ollama/llama.cpp (مدل کوچک) یا درگاه رایگان؛ promptfoo (MIT) اختیاری؛ Streamlit یا CLI.</p><h4>نقشهٔ راه منبع</h4><p><a href="https://shaiinarab.github.io/sace-roadmap-ai/" target="_blank" rel="noopener noreferrer">ai-roadmap ↗</a> · <a href="https://shaiinarab.github.io/sace-roadmap-software-engineering/" target="_blank" rel="noopener noreferrer">نقشهٔ راه هسته ↗</a></p></article><article class="night" id="w2"><div class="num">W2 · ELECTIVE</div><h3>W2 — لینوکس: مالکیت ماشین</h3><p>اول ماشین مجازی، بعد ماشین واقعی و هر ادعا با خروجی (systemctl status، پاسخ curl، خط لاگ). همهٔ آزمایش‌های خطرناک روی VM یا WSL انجام می‌شود؛ پارتیشن واقعی و فایروال روی فلز واقعی ممنوع.</p><div class="meta"><span class="sace-tag">پیش‌نیاز: VM یا WSL</span><span class="sace-tag">چهار جلسهٔ ۵۵ دقیقه‌ای · شب‌های ۳، ۵، ۷، ۹</span></div><div class="tablewrap" style="margin:12px 0"><table><thead><tr><th>جلسه</th><th>شب</th><th>نام</th><th>هدف و تمرین</th><th>خروجی جلسه</th></tr></thead><tbody><tr><td>۱</td><td>شب ۳</td><td><b>شل و فایل‌سیستم</b></td><td>VM/WSL را راه‌اندازی کن؛ pwd/ls/cd/cp/mv/rm، لوله‌ها (|)، تغییر مسیر (&gt;)، grep، find؛ مجوزها (chmod، chown)؛ ساخت یک کاربر آزمایشی؛ صفحهٔ تقلب ۱۰ دستور.</td><td>shell-report.md + ۱۰ دستور</td></tr><tr><td>۲</td><td>شب ۵</td><td><b>بسته‌ها، فرآیندها، سرویس‌ها</b></td><td>نصب بسته با apt/pacman؛ ps، top، kill؛ systemctl status؛ خواندن لاگ با journalctl؛ یک سرویس یا کرون ساده (مثلاً پشتیبان روزانهٔ یک پوشه).</td><td>سرویس یا کرون کارکن + خروجی systemctl status</td></tr><tr><td>۳</td><td>شب ۷</td><td><b>شبکهٔ لینوکس + اسکریپت</b></td><td>ip addr، ss -tulpn، ping، curl؛ کلید SSH و اتصال به VM خودت؛ اسکریپت backup.sh با set -euo pipefail و تست برگرداندن پشتیبان.</td><td>اسکریپت اجراپذیر + گزارش شبکه</td></tr><tr><td>۴</td><td>شب ۹</td><td><b>سرور آزمایشگاهی امن</b></td><td>فایروال (ufw/nftables) با پیش‌فرض deny؛ ورود SSH فقط با کلید و ورود root غیرفعال؛ به‌روزرسانی؛ پشتیبان‌گیری و بازگردانی؛ runbook یک‌صفحه‌ای.</td><td>linux-lab: مراحل، گزارش، runbook، شاهد systemctl</td></tr></tbody></table></div><h4>«انجام‌شده» جلسه‌ها</h4><ul><li>VM/WSL کار می‌کند؛ خروجی whoami، uname -a، ls -la ثبت شد؛ یک مجوز عمداً اشتباه و اصلاحش ثبت شد.</li><li>سرویس/کرون واقعاً اجرا شد؛ خروجی systemctl status یا crontab -l در گزارش است.</li><li>backup.sh یک پوشه را پشتیبان می‌گیرد و برمی‌گرداند؛ ss نشان می‌دهد چه پورتی باز است.</li><li>چک‌لیست سخت‌سازی پر شد؛ هر ادعا با خروجی دستور.</li></ul><h4>خروجی نهایی و غرفهٔ شب‌نمایش</h4><p>مخزن linux-lab — اسکریپت راه‌اندازی + گزارش ماشین (خروجی‌های واقعی) + runbook یک‌صفحه‌ای.</p><h4>ابزار</h4><p>VirtualBox/Virt-Manager یا WSL2 روی ویندوز؛ Ubuntu Server image (از قبل دانلودشده)؛ openssh-server.</p><h4>نقشهٔ راه منبع</h4><p><a href="https://shaiinarab.github.io/sace-roadmap-linux/" target="_blank" rel="noopener noreferrer">linux-roadmap ↗</a> · <a href="https://shaiinarab.github.io/sace-roadmap-software-engineering/" target="_blank" rel="noopener noreferrer">نقشهٔ راه هسته ↗</a></p></article><article class="night" id="w3"><div class="num">W3 · ELECTIVE</div><h3>W3 — امنیت و CTF</h3><p>اول محدوده: دامنهٔ مجاز باید پیش از شروع مکتوب باشد. هدف بیرونی، حساب واقعی، شبکهٔ دانشگاه، دستگاه دیگران یا سرویس عمومی هرگز هدف تمرین نیست. تمرین‌ها فقط در آزمایشگاه‌های آموزشی مجاز (PortSwigger Academy، picoCTF، OverTheWire، CryptoHack) یا هدف ساختگی خودت.</p><div class="meta"><span class="sace-tag">فقط آزمایشگاه‌های آموزشی مجاز</span><span class="sace-tag">چهار جلسهٔ ۵۵ دقیقه‌ای · شب‌های ۳، ۵، ۷، ۹</span></div><div class="tablewrap" style="margin:12px 0"><table><thead><tr><th>جلسه</th><th>شب</th><th>نام</th><th>هدف و تمرین</th><th>خروجی جلسه</th></tr></thead><tbody><tr><td>۱</td><td>شب ۳</td><td><b>محدوده، اخلاق و مبانی وب</b></td><td>برگهٔ Scope بنویس («فقط آزمایشگاه‌های آموزشی را تمرین می‌کنم؛ هدف واقعی نه»)؛ مدل درخواست/پاسخ با DevTools/curl؛ شناسایی پارامترها؛ یک آزمایشگاه مقدماتی PortSwigger (Burp basics).</td><td>scope.md + یادداشت روش + شاهد</td></tr><tr><td>۲</td><td>شب ۵</td><td><b>امنیت وب</b></td><td>یک آزمایشگاه کنترل دسترسی/احراز هویت/ورودی در PortSwigger؛ بازتولید با curl؛ توضیح علت + پیشنهاد اصلاح امن؛ نوشتن گزارش با شواهد.</td><td>نوشتار حل (روش، شاهد، اصلاح)</td></tr><tr><td>۳</td><td>شب ۷</td><td><b>رمزنگاری و جرم‌یابی</b></td><td>encoding/هش/HTTPS در حد مفهوم؛ یک چالش picoCTF (crypto/forensics)؛ خواندن فراداده و ساخت timeline از فایل آموزشی خودت.</td><td>نوشتار حل + timeline</td></tr><tr><td>۴</td><td>شب ۹</td><td><b>معکوس/OSINT یا طراحی چالش</b></td><td>یکی از دو مسیر: تحلیل ایستای یک برنامهٔ اسباب‌بازی، یا OSINT محدود و مسئولانه (منابع عمومی، بدون هدف‌گیری افراد)؛ یا طراحی یک چالش کوچک برای جفت دیگر با راه‌حل و rubric.</td><td>challenge-pack یا نوشتار حل چهارم</td></tr></tbody></table></div><h4>«انجام‌شده» جلسه‌ها</h4><ul><li>scope.md نوشته شد؛ یادداشت روش یک چالش مقدماتی با شاهد.</li><li>نوشتار حل شامل علت آسیب‌پذیری و پیشنهاد اصلاح است، نه فقط payload.</li><li>یک چالش crypto/forensics با روش بازتولیدپذیر.</li><li>یک بستهٔ چالش با راهنما و rubric (یا نوشتار حل چهارم).</li></ul><h4>خروجی نهایی و غرفهٔ شب‌نمایش</h4><p>چهار نوشتار حل (محدوده، فرضیه، شواهد، روش، محدودیت، اصلاح) + یک چالش کوچک طراحی‌شده (اختیاری).</p><h4>ابزار</h4><p>مرورگر + DevTools؛ Burp Community یا curl؛ picoCTF؛ PortSwigger Web Security Academy؛ یک VM ایزوله برای فایل‌های آموزشی.</p><h4>نقشهٔ راه منبع</h4><p><a href="https://shaiinarab.github.io/sace-roadmap-ctf/" target="_blank" rel="noopener noreferrer">ctf-roadmap ↗</a> · <a href="https://shaiinarab.github.io/sace-roadmap-software-engineering/" target="_blank" rel="noopener noreferrer">نقشهٔ راه هسته ↗</a></p></article>
+<h2 style="margin-top:30px">کارگاه‌های ذخیره</h2>
+<p class="lead">فقط اگر تسهیل‌گر حاضر و حداقل ۶ متقاضی باشد؛ وگرنه متقاضیان به آزمایشگاه عمیق می‌روند.</p>
+<div class="tablewrap"><table><thead><tr><th>کد</th><th>نقشهٔ راه</th><th>چهار جلسه (پیشنهاد)</th><th>خروجی</th></tr></thead><tbody>
+<tr><td>W4</td><td>game-development</td><td>صحنهٔ قابل بازی → حس بازی → قاعده/دشمن/صدا → انتشار</td><td>یک بازی کوچک با لینک قابل بازی</td></tr>
+<tr><td>W5</td><td>data</td><td>سؤال → جدول و SQL → پاک‌سازی و نمودار صادقانه → خط لوله</td><td>گزارش/داشبورد از دادهٔ آزاد</td></tr>
+<tr><td>W6</td><td>networking-roadmap</td><td>TCP/IP و آدرس‌دهی → subnetting → سوییچ/روتینگ → سرویس‌ها</td><td>شبکهٔ آزمایشگاهی مستند</td></tr>
+<tr><td>W7</td><td>special-ops-roadmap</td><td>Git و CI/CD → کانتینر → SRE و Observability → خط لوله</td><td>خط لولهٔ کامل</td></tr>
+</tbody></table></div>
+<p class="note"><b>هماهنگی:</b> یک اتاق اصلی برای هسته و آزمایشگاه عمیق، یک اتاق برای کارگاه فعال (اگر دو کارگاه هم‌زمان شد، سه اتاق). هر کارگاه یک تسهیل‌گر + یک منتور پشتیبان. فایل داده یا چالش از قبل دانلودشده در T-3. قانون‌های ایمنی W2 و W3 در اسلاید جلسهٔ ۱ و فرم ثبت‌نام تکرار می‌شود.</p>
+</div></section>
+
+</main>
+<footer><div class="wrap">
+<p><b>شب‌ساخت ۲</b> — بوت‌کمپ شبانهٔ مهندسی نرم‌افزار، بخشی از اکوسیستم یادگیری انجمن علمی مهندسی کامپیوتر مؤسسه آموزش عالی زند شیراز. این برنامه پیشنهادی است و تصویب رسمی نیست.</p>
+<p><a href="https://shaiinarab.github.io/sace-hub/bootcamp/">بوت‌کمپ‌ها در هاب</a> · <a href="https://shaiinarab.github.io/sace-hub/">هاب SACE</a> · <a href="https://shaiinarab.github.io/sace-roadmap-software-engineering/">نقشهٔ راه کارگاه ساخت</a> · <a href="https://github.com/Shaiinarab/sace-event-bootcamp-nights">مخزن</a></p>
+</div></footer>
+
+</body>
+</html>

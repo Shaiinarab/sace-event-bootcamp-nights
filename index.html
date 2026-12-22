@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#04101a">
+<meta name="description" content="بوت‌کمپ شبانهٔ مهندسی نرم‌افزار برای دانشجویان ۱۸–۲۲ سالهٔ SE/CS: ده شب ساخت + یک شب‌نمایش، ۱۹:۰۰–۲۲:۰۰، دونفره، با سه کارگاه موازی هوش مصنوعی، لینوکس و امنیت/CTF.">
+<meta property="og:title" content="شب‌ساخت ۲ — بوت‌کمپ شبانهٔ مهندسی نرم‌افزار | SACE">
+<meta property="og:description" content="بوت‌کمپ شبانهٔ مهندسی نرم‌افزار برای دانشجویان ۱۸–۲۲ سالهٔ SE/CS: ده شب ساخت + یک شب‌نمایش، ۱۹:۰۰–۲۲:۰۰، دونفره، با سه کارگاه موازی هوش مصنوعی، لینوکس و امنیت/CTF.">
+<meta property="og:url" content="https://shaiinarab.github.io/sace-event-bootcamp-nights/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://shaiinarab.github.io/sace-event-bootcamp-nights/">
+<title>شب‌ساخت ۲ — بوت‌کمپ شبانهٔ مهندسی نرم‌افزار | SACE</title>
+<style>
+:root{color-scheme:dark;--bg:#04101a;--panel:#0a1d2b;--panel2:#0e2738;--line:#1d3f52;--text:#eaf6ff;--muted:#93b1c4;--accent:#7fd1ff;--radius:20px;--ink:#04101a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:radial-gradient(ellipse at 84% 0%,#0e2738 0,transparent 36rem),radial-gradient(ellipse at 6% 42%,#0a1d2b 0,transparent 32rem),var(--bg);color:var(--text);font-family:Vazirmatn,"Noto Sans Arabic",Tahoma,system-ui,sans-serif;line-height:1.9;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
+.skip{position:absolute;top:-3rem;right:1rem;background:var(--accent);color:var(--ink);padding:8px 14px;border-radius:8px;z-index:30}.skip:focus{top:12px}
+.top{border-bottom:1px solid var(--line);font-size:11px;color:var(--muted);padding:8px 16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.top b{color:var(--accent);letter-spacing:.1em;direction:ltr}
+.header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,#04101a 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;direction:ltr;letter-spacing:.06em}
+.mark{width:38px;height:38px;border:1px solid var(--accent);border-radius:11px;display:grid;place-items:center;font-size:19px;background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.brand small{display:block;color:var(--muted);font-size:10px;font-weight:500;letter-spacing:0;text-align:right;direction:rtl}
+.navlinks{display:flex;gap:18px;color:var(--muted);font-size:12px;flex-wrap:wrap}
+.navlinks a:hover{color:var(--accent)}
+.nav-cta{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--accent);font-size:12px;white-space:nowrap}
+.hero{padding:64px 0 8px}
+.eyebrow{font:11px system-ui;letter-spacing:.18em;color:var(--accent);direction:ltr;text-align:right;margin:0}
+h1{font-size:clamp(30px,5.2vw,52px);line-height:1.35;margin:10px 0 14px}
+.hero-copy{color:var(--muted);max-width:780px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.pill{border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:4px 13px;font-size:12px;background:color-mix(in srgb,var(--accent) 7%,transparent)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:4px 0 30px}
+.cta{display:inline-block;background:var(--accent);color:var(--ink);font-weight:800;border-radius:12px;padding:11px 24px}
+.cta.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.section{padding:42px 0}
+.section.alt{background:color-mix(in srgb,var(--panel) 42%,transparent);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(22px,3.4vw,32px);margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 24px;max-width:780px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px;transition:border-color .18s ease,transform .18s ease}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card .num{font:700 12px system-ui;color:var(--accent);letter-spacing:.2em;direction:ltr;text-align:right}
+.card h3{margin:6px 0 8px;font-size:18px;line-height:1.5}
+.card p{color:var(--muted);font-size:13.5px;margin:0 0 8px}
+.card ul{color:var(--muted);font-size:13px;padding-right:18px;margin:0}
+.card li{margin:4px 0}
+.lvl{display:inline-block;margin-top:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:11px;color:var(--accent)}
+code{direction:ltr;display:inline-block;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:0 7px;font-size:12px;color:var(--accent)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:520px}
+th,td{border-bottom:1px solid var(--line);padding:11px 14px;text-align:right;vertical-align:top}
+th{background:var(--panel2);color:var(--accent);font-weight:700}
+td{color:var(--muted)}tr:last-child td{border-bottom:0}
+.sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;padding:0;list-style:none;margin:0}
+.sources a{display:block;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13px}
+.sources a:hover{border-color:var(--accent);color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted);font-size:12.5px}
+footer a{color:var(--accent)}
+@media(max-width:760px){
+  .navlinks{display:none}
+  .hero{padding:44px 0 4px}
+  .section{padding:32px 0}
+  .card{padding:16px}
+}
+@media(prefers-reduced-motion:reduce){.card:hover{transform:none}}
+
+.sace-bar{flex-wrap:wrap}
+.night{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin:0 0 16px;scroll-margin-top:120px}
+.night .num{font:700 12px system-ui;color:var(--accent);letter-spacing:.2em;direction:ltr;text-align:right}
+.night h3{margin:4px 0 6px;font-size:20px;line-height:1.5}
+.night h4{margin:14px 0 4px;font-size:14px;color:var(--accent)}
+.night p{color:var(--muted);font-size:13.5px;margin:4px 0}
+.night ol,.night ul{color:var(--muted);font-size:13.5px;padding-right:20px;margin:0}
+.night li{margin:4px 0}
+.night .meta{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 6px}
+.done{border:1px dashed var(--line);border-radius:12px;padding:10px 14px;font-size:13px;color:var(--text);background:var(--panel2)}
+.note{border-right:3px solid var(--accent);padding:10px 14px;background:var(--panel2);border-radius:10px;color:var(--muted);font-size:13.5px;margin:18px 0}
+
+</style>
+<link rel="stylesheet" href="./assets/fonts.css"><link rel="stylesheet" href="./assets/sace-pathway.css">
+</head>
+<body>
+<a class="skip" href="#main">پرش به محتوای اصلی</a>
+<div class="top"><span>SACE · شب‌ساخت ۲ — بوت‌کمپ شبانهٔ مهندسی نرم‌افزار</span><b>sace-event-bootcamp-nights</b></div>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="./"><span class="mark">۲</span><span>شب‌ساخت ۲<small>ده شب ساخت، یک ابزار واقعی</small></span></a>
+<nav class="navlinks" aria-label="ناوبری اصلی"><a href="./#structure">ساختار</a><a href="./#schedule">تقویم</a><a href="./#electives">کارگاه‌ها</a><a href="./#showcase">شب‌نمایش</a><a href="nights.html">۱۰ شب</a><a href="electives.html">جزئیات کارگاه‌ها</a><a href="register.html">ثبت‌نام</a></nav>
+<a class="nav-cta" href="https://shaiinarab.github.io/sace-hub/">SACE Hub ↗</a>
+</div></header>
+<nav class="sace-bar" aria-label="ناوبری شب‌ساخت"><a href="#start-here"><span class="n">۰۱</span>شروع</a><a href="#structure"><span class="n">۰۲</span>ساختار</a><a href="#schedule"><span class="n">۰۳</span>تقویم</a><a href="#electives"><span class="n">۰۴</span>کارگاه‌ها</a><a href="#showcase"><span class="n">۰۵</span>شب‌نمایش</a><a href="nights.html"><span class="n">۰۶</span>۱۰ شب</a><a href="register.html"><span class="n">۰۷</span>ثبت‌نام</a><a href="#sace-diag"><span class="n">۰۸</span>آزمون آمادگی</a><a href="#next-steps"><span class="n">۰۹</span>ادامه</a></nav>
+<main id="main">
+
+<section class="hero" id="top"><div class="wrap">
+<p class="eyebrow">SACE BOOTCAMP NIGHTS · شب‌ساخت ۲</p>
+<h1>ده شب بساز؛<br>جوری تحویل بده که غریبه هم اجرا کند.</h1>
+<p class="hero-copy">شب‌ساخت ۲ بوت‌کمپ شبانهٔ مهندسی نرم‌افزار برای دانشجویان ۱۸–۲۲ سالهٔ مهندسی نرم‌افزار و علوم کامپیوتر است. هر جفت در ده شب یک ابزار داده‌محور کوچک می‌سازد — ترمینال، Git، CLI، تست، SQLite، API، CI و تحویل — و در شب‌نمایش از آن دفاع می‌کند. کنار هسته، سه کارگاه موازی هم هست: هوش مصنوعی کاربردی، لینوکس، و امنیت و CTF؛ همه از نقشه‌های راه خود انجمن.</p>
+<div class="pills"><span class="pill">۱۰ شب + ۱ شب‌نمایش</span><span class="pill">۱۹:۰۰–۲۲:۰۰</span><span class="pill">دونفره</span><span class="pill">Python یا Node</span><span class="pill">SQLite</span><span class="pill">GitHub Actions</span><span class="pill">ابزار آزاد</span></div>
+<div class="actions"><a class="cta" href="#start-here">از اینجا شروع کن</a><a class="cta ghost" href="nights.html">برنامهٔ هر شب</a><a class="cta ghost" href="electives.html">کارگاه‌های موازی</a><a class="cta ghost" href="register.html">ثبت‌نام</a></div>
+</div></section>
+
+<section class="sace-start" id="start-here"><p class="sace-eyebrow">SACE START HERE</p><h2>قبل از «شب‌ساخت ۲» این‌ها را چک کن</h2><p class="sace-sub">این کارت نقطهٔ شروع صادقانهٔ برنامه است: اگر پیش‌نیازها را داری در فرم بنویس؛ اگر نداری، مسیر جایگزین را می‌بینی. آزمون آمادگی پایین صفحه می‌گوید از کدام شب راحت‌تر شروع می‌کنی و کدام کارگاه به تو می‌خورد.</p><ul class="sace-reqs"><li><b>یک زبان برنامه‌نویسی</b><span>Python، Java، C++ یا JavaScript — در سطح حل تمرین و خواندن خطا. بوت‌کمپ از صفر برنامه‌نویسی شروع نمی‌کند؛ شکاف دانشجو ابزار، تمرین و کار تیمی است، نه تئوری.</span></li><li><b>لپ‌تاپ یا Codespaces</b><span>ویندوز، مک یا لینوکس. اگر لپ‌تاپ نداری، دونفره کار می‌کنی یا از GitHub Codespaces (۱۸۰ ساعت در ماه با Student Pack) استفاده می‌کنی.</span></li><li><b>حساب GitHub</b><span>مخزن عمومی، تاریخ کامیت، PR و CI — همه اینجا اتفاق می‌افتد.</span></li><li><b>ده شب + یک شب‌نمایش</b><span>شنبه تا چهارشنبه، ۱۹:۰۰–۲۲:۰۰ (درها ۱۸:۳۰). تکلیف کاغذی برای روز بی‌برق داریم؛ برق هیچ شبی را لغو نمی‌کند.</span></li></ul><div class="sace-meta"><span class="sace-tag">مبتدی تا میانی</span><span class="sace-tag">دانشجوی SE/CS</span><span class="sace-tag">حداکثر ۳۰ نفر (۱۵ جفت)</span><span class="sace-tag">هزینه صفر</span><span class="sace-tag">آنلاین (پیش‌فرض)</span></div></section>
+
+<section class="section" id="structure"><div class="wrap">
+<h2>یک هسته برای همه، سه کارگاه برای انتخاب</h2>
+<p class="lead">هسته از هشت مرحلهٔ نقشهٔ راه کارگاه ساخت نرم‌افزار SACE ساخته شده: ترمینال ← Git ← برنامهٔ کوچک ← داده و تست ← API ← CI و بازبینی ← تحویل. در بلوک B شب‌های ۳، ۵، ۷ و ۹ هر کس یکی را انتخاب می‌کند: کارگاه موازی، آزمایشگاه عمیق، یا کلینیک منتور.</p>
+<div class="grid">
+<article class="card"><span class="num">۰۱ · هسته</span><h3>برای همه، هر شب</h3><p>ترمینال، Git، CLI، تست، SQLite، API، CI، README و تحویل. اسپرینت A هر شب یک خروجی قابل بررسی دارد.</p><span class="lvl">اجباری</span></article>
+<article class="card"><span class="num">۰۲ · کارگاه موازی</span><h3>شب‌های ۳، ۵، ۷، ۹</h3><p>W1 هوش مصنوعی کاربردی، W2 لینوکس، W3 امنیت و CTF؛ هر کدام چهار جلسهٔ ۵۵ دقیقه‌ای از یک نقشهٔ راه SACE.</p><span class="lvl">۱۲–۱۵ نفر</span></article>
+<article class="card"><span class="num">۰۳ · آزمایشگاه عمیق</span><h3>شب‌های بدون کارگاه</h3><p>کارت چالشی همان شب: coverage، ایندکس، Docker، rebase ساده، احراز هویت. برای کسی که کارگاه نمی‌خواهد یا سریع‌تر پیش می‌رود.</p><span class="lvl">اختیاری</span></article>
+<article class="card"><span class="num">۰۴ · کلینیک منتور</span><h3>نوبت ۱۵ دقیقه‌ای</h3><p>برای گیرکرده‌ها؛ هر منتور دو تا سه جفت مشخص دارد و نسبت منتور ۱ به ۸ تا ۱۰ است.</p><span class="lvl">همیشه باز</span></article>
+</div>
+<h3 style="margin-top:28px">قالب ثابت هر شب — ۱۹:۰۰ تا ۲۲:۰۰</h3>
+<div class="tablewrap"><table><thead><tr><th>ساعت</th><th>بلوک</th><th>مدت</th></tr></thead><tbody>
+<tr><td>۱۸:۳۰</td><td>درها باز + چک برق + چک صدا</td><td>۳۰′</td></tr>
+<tr><td>۱۹:۰۰</td><td>بریف شب: هدف، خروجی امشب، قرارداد امشب</td><td>۱۰′</td></tr>
+<tr><td>۱۹:۱۰</td><td>نفس مهارتی: دموی زنده یا کارگاه کوتاه (ضبط می‌شود)</td><td>۲۵′</td></tr>
+<tr><td>۱۹:۳۵</td><td><b>اسپرینت A — هسته:</b> ساختن خروجی امشب</td><td>۵۰′</td></tr>
+<tr><td>۲۰:۲۵</td><td>استراحت بی‌صفحه</td><td>۱۰′</td></tr>
+<tr><td>۲۰:۳۵</td><td><b>بلوک B:</b> کارگاه موازی / آزمایشگاه عمیق / کلینیک منتور</td><td>۵۵′</td></tr>
+<tr><td>۲۱:۳۰</td><td>استندآپ ۳۰ ثانیه‌ای + نمایش کوچک + بلیت خروج</td><td>۲۵′</td></tr>
+<tr><td>۲۱:۵۵</td><td>اعلام تکلیف فردا + کیت فردا</td><td>۵′</td></tr>
+</tbody></table></div>
+<p class="note"><b>قاعدهٔ طلایی:</b> هر شب یک خروجی قابل بررسی دارد — لینک، کامیت، خروجی دستور یا فایل. شب بدون خروجی، شب شکست‌خورده است. هر دو نفر یک مخزن دارند و نقش راننده و ناظر را هر ۲۵ دقیقه عوض می‌کنند.</p>
+</div></section>
+
+<section class="section alt" id="schedule"><div class="wrap">
+<h2>دو دور، هر کدام ده شب + یک شب‌نمایش</h2>
+<p class="lead">تاریخ‌ها با روز هفته تطبیق داده شده‌اند. پنجرهٔ ۱۶ دی تا ۳۰ بهمن امتحانات و نوروز قفل است؛ هیچ دوری آن‌جا نیست. پنجشنبهٔ میان هر دور کلینیک اختیاری بدون محتوای تازه است و جمعه‌ها استراحت.</p>
+<div class="tablewrap"><table><thead><tr><th>دور</th><th>شب‌های ۱–۵</th><th>شب‌های ۶–۱۰</th><th>شب‌نمایش</th></tr></thead><tbody>
+<tr><td><b>دور ۱</b><br>۱ تا ۱۳ اسفند ۱۴۰۵<br><span class="muted">۲۰ فوریه–۴ مارس ۲۰۲۷</span></td><td>شنبه ۱ تا چهارشنبه ۵ اسفند</td><td>شنبه ۸ تا چهارشنبه ۱۲ اسفند</td><td><b>پنجشنبه ۱۳ اسفند</b><br><span class="muted">۴ مارس ۲۰۲۷</span></td></tr>
+<tr><td><b>دور ۲</b><br>۲۸ فروردین تا ۹ اردیبهشت ۱۴۰۶<br><span class="muted">۱۷–۲۹ آوریل ۲۰۲۷</span></td><td>شنبه ۲۸ فروردین تا چهارشنبه ۱ اردیبهشت</td><td>شنبه ۴ تا چهارشنبه ۸ اردیبهشت</td><td><b>پنجشنبه ۹ اردیبهشت</b><br><span class="muted">۲۹ آوریل ۲۰۲۷</span></td></tr>
+</tbody></table></div>
+<p class="note">پیش‌فرض آنلاین است؛ اگر سالن تأمین‌برق و حداقل ۱۲ نفر ثبت‌نام حضوری فراهم شد، همان سرفصل در همان قالب اجرا می‌شود. کارگاه موازی به دو اتاق مجازی یا دو گوشهٔ سالن نیاز دارد.</p>
+<h3 style="margin-top:26px">ده شب هسته در یک نگاه</h3>
+<div class="grid"><article class="card"><a class="num" href="nights.html#n1">شب ۱</a><h3><a href="nights.html#n1">ماشین و مخزن</a></h3><p>مخزن + اسکریپت اجرا + ۲ کامیت</p><span class="lvl">مرحلهٔ ۱–۲</span></article><article class="card"><a class="num" href="nights.html#n2">شب ۲</a><h3><a href="nights.html#n2">Git بدون ترس</a></h3><p>۲ PR ادغام‌شده + ۱ تعارض حل‌شده</p><span class="lvl">مرحلهٔ ۲</span></article><article class="card"><a class="num" href="nights.html#n3">شب ۳</a><h3><a href="nights.html#n3">یک برنامهٔ کوچک</a></h3><p>ابزار CLI v0 با سه فرمان</p><span class="lvl">مرحلهٔ ۳</span></article><article class="card"><a class="num" href="nights.html#n4">شب ۴</a><h3><a href="nights.html#n4">تست</a></h3><p>تست سبز (≥۶) + یک باگ واقعی گرفته‌شده</p><span class="lvl">مرحلهٔ ۵</span></article><article class="card"><a class="num" href="nights.html#n5">شب ۵</a><h3><a href="nights.html#n5">داده را جدی بگیر</a></h3><p>دادهٔ JSON به SQLite منتقل شد</p><span class="lvl">مرحلهٔ ۴</span></article><article class="card"><a class="num" href="nights.html#n6">شب ۶</a><h3><a href="nights.html#n6">واسط و API</a></h3><p>endpoint/قرارداد با خطای درست</p><span class="lvl">مرحلهٔ ۶</span></article><article class="card"><a class="num" href="nights.html#n7">شب ۷</a><h3><a href="nights.html#n7">CI و بازبینی</a></h3><p>CI سبز + تیک قرمز عمدی + بازبینی</p><span class="lvl">مرحلهٔ ۷</span></article><article class="card"><a class="num" href="nights.html#n8">شب ۸</a><h3><a href="nights.html#n8">جریان کامل</a></h3><p>یک جریان سرتاسر + تست + لاگ</p><span class="lvl">ادغام مرحلهٔ ۴ + ۶</span></article><article class="card"><a class="num" href="nights.html#n9">شب ۹</a><h3><a href="nights.html#n9">تحویل: غریبه اجرا کند</a></h3><p>جفت دیگر پروژه را از README اجرا کرد</p><span class="lvl">مرحلهٔ ۸</span></article><article class="card"><a class="num" href="nights.html#n10">شب ۱۰</a><h3><a href="nights.html#n10">نسخهٔ ۰٫۱</a></h3><p>تگ v0.1 + ویدیو + پوستر</p><span class="lvl">پایان مرحلهٔ ۸</span></article></div>
+<p style="margin-top:18px"><a class="cta ghost" href="nights.html">بریف کامل ده شب ←</a></p>
+</div></section>
+
+<section class="section" id="electives"><div class="wrap">
+<h2>کارگاه‌های موازی</h2>
+<p class="lead">کارگاه‌ها جای هسته را نمی‌گیرند؛ در بلوک B شب‌های ۳، ۵، ۷ و ۹ برگزار می‌شوند، هر کدام یک تسهیل‌گر دارند که خودش آن نقشهٔ راه را رفته، و خروجی‌شان در غرفهٔ شب‌نمایش دیده می‌شود.</p>
+<div class="grid"><article class="card"><span class="num">W1</span><h3><a href="electives.html#w1">هوش مصنوعی کاربردی</a></h3><p>دموی قشنگ با ده خط کد ساخته می‌شود؛ سرویس قابل دفاع نه.</p><span class="lvl">پیش‌نیاز: Python مقدماتی</span></article><article class="card"><span class="num">W2</span><h3><a href="electives.html#w2">لینوکس: مالکیت ماشین</a></h3><p>اول ماشین مجازی، بعد ماشین واقعی و هر ادعا با خروجی (systemctl status، پاسخ curl، خط لاگ).</p><span class="lvl">پیش‌نیاز: VM یا WSL</span></article><article class="card"><span class="num">W3</span><h3><a href="electives.html#w3">امنیت و CTF</a></h3><p>اول محدوده: دامنهٔ مجاز باید پیش از شروع مکتوب باشد.</p><span class="lvl">فقط آزمایشگاه‌های آموزشی مجاز</span></article></div>
+<p class="note">اگر جلسهٔ کارگاه با تکلیف هسته تداخل کرد، تکلیف هسته اول است. اولویت ثبت‌نام کارگاه با زودتر ثبت‌نام‌کردن است؛ کارگاه بدون تسهیل‌گر برگزار نمی‌شود و افرادش به آزمایشگاه عمیق می‌روند.</p>
+<p><a class="cta ghost" href="electives.html">جزئیات چهار جلسهٔ هر کارگاه ←</a></p>
+</div></section>
+
+<section class="section alt" id="showcase"><div class="wrap">
+<h2>شب‌نمایش</h2>
+<p class="lead">پنجشنبهٔ پایان هر دور، ۱۹:۰۰ تا ۲۱:۰۰. تحویل نهایی پایان شب ۱۰ است؛ شب‌نمایش فقط نمایش است: گالری پوستر، دموی زندهٔ ۵ دقیقه‌ای برای هر جفت، غرفهٔ کارگاه‌ها، رأی مردمی و جایزه‌ها.</p>
+<div class="tablewrap"><table><thead><tr><th>معیار</th><th>امتیاز</th><th>داور چه می‌بیند</th></tr></thead><tbody><tr><td><b>دموی کارگر</b></td><td>۲۵</td><td>روی ورودی واقعی سرتاسر اجرا می‌شود؛ مسیر شکست هم نشان داده می‌شود</td></tr><tr><td><b>کیفیت مهندسی</b></td><td>۲۵</td><td>مخزن، ساختار، README قابل اجرا، تست، CI سبز، تاریخچهٔ کامیت، بازبینی</td></tr><tr><td><b>شواهد</b></td><td>۲۰</td><td>تست/ارزیابی/بنچمارک درست؛ روش، خطاها، محدودیت‌ها (برای AI: عدد اندازه‌گیری‌شده)</td></tr><tr><td><b>یادگیری و مالکیت</b></td><td>۲۰</td><td>هر عضو یک تصمیم را توضیح می‌دهد؛ چه چیزی شکست خورد؛ قدم بعدی</td></tr><tr><td><b>ارتباط</b></td><td>۱۰</td><td>۵ دقیقهٔ واضح، سر وقت، پاسخ صادقانه</td></tr></tbody></table></div>
+<p class="note"><b>سه قاعدهٔ داور:</b> ناتمام جریمه نمی‌شود؛ جلوه از یادگیری امتیاز بیشتر نمی‌گیرد؛ هر امتیاز با شاهد روی پروژه توضیح داده می‌شود. سه داور مستقل میانگین می‌گیرند.<br><b>غرفهٔ کارگاه‌ها:</b> خروجی کارگاه + گزارش یک‌صفحه‌ای (روش، شاهد، محدودیت). برای W1 عدد ارزیابی لازم است؛ برای W2 خروجی systemctl یا اسکریپت؛ برای W3 چهار نوشتار حل با شاهد و اصلاح.</p>
+<p><b>جایزه‌ها (بدون پول):</b> بهترین دموی کارگر · بهترین مهندسی · بهترین شواهد · بهترین یادگیری · اشارهٔ ویژهٔ «آفلاین‌مقاوم» · انتخاب مردمی · بهترین خروجی کارگاه موازی؛ به‌همراه گواهی دیجیتال و نشان‌ها (First Commit، First Deploy، Bug Hunter، First Green CI، Lab Rat، Eval Honest).</p>
+</div></section>
+
+<section class="section" id="rules"><div class="wrap">
+<h2>قاعده‌ها، ابزار و برق</h2>
+<p class="lead">این قاعده‌ها برای ایمنی، صداقت فنی و بازتولیدپذیری‌اند؛ نه برای سخت‌گیری بی‌دلیل.</p>
+<div class="tablewrap"><table><thead><tr><th>قاعده</th><th>چرا</th></tr></thead><tbody><tr><td><b>یک خروجی در هر شب</b></td><td>شب بدون لینک، کامیت یا خروجی دستور، شب شکست‌خورده است.</td></tr><tr><td><b>کار دونفره</b></td><td>هر دو یک مخزن؛ راننده و ناظر هر ۲۵ دقیقه عوض می‌شوند.</td></tr><tr><td><b>بدون دادهٔ شخصی</b></td><td>دادهٔ ثبت‌نام فقط در فایل محلی تیم اجرا می‌ماند و به سرویس بیرونی نمی‌رود.</td></tr><tr><td><b>ابزار آزاد و بدون پول</b></td><td>GitHub Student Pack، SQLite، pytest/vitest، Ollama یا مدل کوچک؛ هزینهٔ ثبت‌نام صفر.</td></tr><tr><td><b>برق و اینترنت</b></td><td>۱۸:۰۰ نگهبان برق وضعیت را چک می‌کند؛ اگر قطعی بود، شب در بله متن‌محور ادامه پیدا می‌کند. برق شب را لغو نمی‌کند، فقط تنزل می‌دهد.</td></tr><tr><td><b>کارگاه امنیت</b></td><td>فقط آزمایشگاه‌های آموزشی مجاز (PortSwigger، picoCTF، OverTheWire، CryptoHack)؛ هدف واقعی ممنوع. W2 روی VM یا WSL.</td></tr></tbody></table></div>
+<h3 style="margin-top:26px">ابزارها</h3>
+<p>VS Code و Git · Python 3.12 (پیشنهاد: کتابخانهٔ استاندارد + sqlite3 + pytest) یا Node 22 (node --test/vitest) · SQLite · GitHub Actions · GitHub Student Pack (Pro، ۳٬۰۰۰ دقیقهٔ Actions و ۱۸۰ ساعت Codespaces در ماه، Copilot Student) · Ollama یا llama.cpp برای W1 · Jitsi یا اسکای‌روم + بله. همه بدون کارت اعتباری.</p>
+<h3 style="margin-top:20px">منابع</h3>
+<ul class="sources">
+<li><a href="https://shaiinarab.github.io/sace-roadmap-software-engineering/" target="_blank" rel="noopener noreferrer">نقشهٔ راه کارگاه ساخت نرم‌افزار ↗</a></li>
+<li><a href="https://shaiinarab.github.io/sace-roadmap-ai/" target="_blank" rel="noopener noreferrer">نقشهٔ راه هوش مصنوعی ↗</a></li>
+<li><a href="https://shaiinarab.github.io/sace-roadmap-linux/" target="_blank" rel="noopener noreferrer">نقشهٔ راه لینوکس ↗</a></li>
+<li><a href="https://shaiinarab.github.io/sace-roadmap-ctf/" target="_blank" rel="noopener noreferrer">نقشهٔ راه امنیت و CTF ↗</a></li>
+<li><a href="https://shaiinarab.github.io/sace-hub/bootcamp/" target="_blank" rel="noopener noreferrer">کاتالوگ بوت‌کمپ‌ها در هاب ↗</a></li>
+<li><a href="https://education.github.com/pack" target="_blank" rel="noopener noreferrer">GitHub Student Developer Pack ↗</a></li>
+<li><a href="https://carpentries.org/blog/2015/11/teaching-extreme-ranges/" target="_blank" rel="noopener noreferrer">The Carpentries — Teaching Bimodal Workshops ↗</a></li>
+<li><a href="https://documents1.worldbank.org/curated/en/724091536744977367/pdf/130736-WP-PUBLIC-CodingBootcamps.pdf" target="_blank" rel="noopener noreferrer">World Bank — Coding Bootcamps: Guide for Practitioners (2018) ↗</a></li>
+</ul>
+<p class="note">منابع بیرونی در ۲۹ آذر ۱۴۰۵ / ۲۰ دسامبر ۲۰۲۶ دیده شده‌اند. متن کامل برنامه و بریف‌ها در مخزن داخلی «association/bootcamp/» (plan، core-nights، electives، registration) نگه داشته می‌شود.</p>
+</div></section>
+
+<section class="sace-diag" id="sace-diag"></section>
+<section class="sace-next" id="next-steps"><p class="sace-eyebrow">WHERE TO CONTINUE</p><h2>از اینجا کجا ادامه بدهی؟</h2><p class="sace-sub">شب‌ساخت ۲ نسخهٔ گروهی نقشهٔ راه کارگاه ساخت نرم‌افزار SACE است. بعد از شب ۱۰، این مسیرها ادامهٔ طبیعی‌اند — هم خودخوان در هاب، هم در دور بعدی بوت‌کمپ.</p><div class="sace-links"><a class="sace-link" href="https://shaiinarab.github.io/sace-roadmap-software-engineering/"><b>مسیر کارگاه ساخت نرم‌افزار</b><span>هشت مرحلهٔ هسته، با نسخهٔ خودخوان و آزمون تشخیصی.</span></a><a class="sace-link" href="https://shaiinarab.github.io/sace-roadmap-ai/"><b>مسیر هوش مصنوعی</b><span>ادامهٔ W1: از مدل و ارزیابی تا RAG و عامل‌ها.</span></a><a class="sace-link" href="https://shaiinarab.github.io/sace-roadmap-linux/"><b>مسیر لینوکس</b><span>ادامهٔ W2: از شل تا سرور آزمایشگاهی امن.</span></a><a class="sace-link" href="https://shaiinarab.github.io/sace-roadmap-ctf/"><b>مسیر امنیت و CTF</b><span>ادامهٔ W3: روش حل، شواهد و محدودهٔ مجاز.</span></a><a class="sace-link" href="https://shaiinarab.github.io/sace-hub/bootcamp/"><b>بوت‌کمپ‌ها در هاب</b><span>کاتالوگ بوت‌کمپ‌های انجمن در هاب SACE.</span></a><a class="sace-link" href="https://shaiinarab.github.io/sace-hub/"><b>هاب SACE</b><span>همهٔ مسیرها، کارگاه‌ها و رویدادهای انجمن.</span></a></div></section>
+
+</main>
+<footer><div class="wrap">
+<p><b>شب‌ساخت ۲</b> — بوت‌کمپ شبانهٔ مهندسی نرم‌افزار، بخشی از اکوسیستم یادگیری انجمن علمی مهندسی کامپیوتر مؤسسه آموزش عالی زند شیراز. این برنامه پیشنهادی است و تصویب رسمی نیست.</p>
+<p><a href="https://shaiinarab.github.io/sace-hub/bootcamp/">بوت‌کمپ‌ها در هاب</a> · <a href="https://shaiinarab.github.io/sace-hub/">هاب SACE</a> · <a href="https://shaiinarab.github.io/sace-roadmap-software-engineering/">نقشهٔ راه کارگاه ساخت</a> · <a href="https://github.com/Shaiinarab/sace-event-bootcamp-nights">مخزن</a></p>
+</div></footer>
+<script>window.SACE_DIAG={"title": "آزمون آمادگی — جایت را پیدا کن و کارگاهت را انتخاب کن", "intro": "به هر پرسش صادقانه جواب بده؛ گزینهٔ غلط یا «نمی‌دانم» ایرادی ندارد. نتیجه می‌گوید از کدام شب راحت‌تر شروع می‌کنی و کجا باید کلینیک بگیری. این آزمون دروازه‌ای نیست؛ فقط نقشهٔ تو را دقیق‌تر می‌کند.", "stages": [{"num": "00", "title": "زبان و ترمینال", "qs": [{"q": "در ترمینال کدام دستور نشان می‌دهد در کدام پوشه هستی؟", "opts": ["cd", "pwd", "ls", "git init"], "a": 1, "concept": "پوشهٔ جاری"}, {"q": "اسکریپت تو با ورودی خالی چه باید بکند؟", "opts": ["کرش کند", "پیام روشن بدهد و کد خروج غیرصفر برگرداند", "بی‌صدا تمام شود", "همیشه خروجی چاپ کند"], "a": 1, "concept": "اعتبارسنجی ورودی"}]}, {"num": "01", "title": "Git و همکاری", "qs": [{"q": "برای تغییر یک قابلیت بدون دست‌زدن به main چه می‌کنی؟", "opts": ["مستقیم روی main کامیت می‌کنم", "شاخهٔ ویژگی می‌سازم و PR باز می‌کنم", "مخزن جدید می‌سازم", "تغییر را در فایل متنی می‌فرستم"], "a": 1, "concept": "شاخه و PR"}, {"q": "در یک تعارض merge، کار درست چیست؟", "opts": ["حذف کد طرف مقابل", "فهمیدن هر دو تغییر و حل‌کردن تعارض، بعد commit", "پاک‌کردن مخزن", "force push روی main"], "a": 1, "concept": "حل تعارض"}]}, {"num": "02", "title": "داده و تست", "qs": [{"q": "کدام کلید در SQLite باید یک جدول را یکتا نگه دارد؟", "opts": ["PRIMARY KEY", "ORDER BY", "JOIN", "LIKE"], "a": 0, "concept": "کلید اصلی"}, {"q": "اولین قدم وقتی یک باگ پیدا می‌کنی چیست؟", "opts": ["کد را عوض کن و ببین چه می‌شود", "یک تست بنویس که باگ را نشان دهد، قرمز ببین، بعد اصلاح کن", "باگ را در README بنویس", "تست‌های قبلی را پاک کن"], "a": 1, "concept": "باگ ← تست ← اصلاح"}]}, {"num": "03", "title": "API، CI و تحویل", "qs": [{"q": "ورودی نامعتبر برای یک endpoint چه پاسخی دارد؟", "opts": ["۲۰۱ Created", "۴۰۰ Bad Request", "۲۰۰ OK با پیام خطا", "۵۰۰ Internal Server Error"], "a": 1, "concept": "کد وضعیت"}, {"q": "معنی سبز شدن CI چیست؟", "opts": ["کد خوب است", "تست‌ها و lint روی همان کامیت سبز اجرا شده‌اند", "پروژه deploy شد", "نیاز به بازبینی نیست"], "a": 1, "concept": "CI سبز"}, {"q": "تحویل شب ۹ یعنی چه؟", "opts": ["ویدیو دارم", "غریبه بدون کمک من پروژه را از README اجرا می‌کند", "کد روی لپ‌تاپ من کار می‌کند", "تست دارم"], "a": 1, "concept": "بازتولیدپذیری"}]}], "nextLinks": [{"t": "نقشهٔ راه کارگاه ساخت نرم‌افزار", "href": "https://shaiinarab.github.io/sace-roadmap-software-engineering/", "d": "هشت مرحلهٔ هسته، با نسخهٔ خودخوان و آزمون تشخیصی."}, {"t": "نقشهٔ راه هوش مصنوعی", "href": "https://shaiinarab.github.io/sace-roadmap-ai/", "d": "ادامهٔ W1: از مدل و ارزیابی تا RAG و عامل‌ها."}, {"t": "نقشهٔ راه لینوکس", "href": "https://shaiinarab.github.io/sace-roadmap-linux/", "d": "ادامهٔ W2: از شل تا سرور آزمایشگاهی امن."}, {"t": "نقشهٔ راه امنیت و CTF", "href": "https://shaiinarab.github.io/sace-roadmap-ctf/", "d": "ادامهٔ W3: روش حل، شواهد و محدودهٔ مجاز."}, {"t": "هاب SACE", "href": "https://shaiinarab.github.io/sace-hub/", "d": "همهٔ مسیرها، کارگاه‌ها و رویدادهای انجمن."}, {"t": "بوت‌کمپ‌ها در هاب", "href": "https://shaiinarab.github.io/sace-hub/bootcamp/", "d": "صفحهٔ بوت‌کمپ‌های انجمن در هاب؛ شب‌ساخت ۲ اینجا معرفی شده است."}]};</script><script src="./assets/sace-diag.js"></script>
+</body>
+</html>
